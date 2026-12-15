@@ -36,4 +36,13 @@ public class GitHubService {
                 .retrieve()
                 .body(String.class);
     }
+    
+    public String getPullRequests(String owner, String repo) {
+
+        return restClient.get()
+                .uri("/repos/{owner}/{repo}/pulls?state=all",
+                        owner, repo)
+                .retrieve()
+                .body(String.class);
+    }
 }

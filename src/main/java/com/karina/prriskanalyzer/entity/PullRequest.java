@@ -11,6 +11,7 @@ public class PullRequest {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    private Integer githubPrNumber;
 
     private String title;
 
@@ -87,5 +88,13 @@ public class PullRequest {
 
     public void setCreatedAt(LocalDateTime createdAt) {
         this.createdAt = createdAt;
+    }
+    
+    public Integer getGithubPrNumber() {
+        return githubPrNumber;
+    }
+
+    public void setGithubPrNumber(Integer githubPrNumber) {
+        this.githubPrNumber = githubPrNumber;
     }
 }

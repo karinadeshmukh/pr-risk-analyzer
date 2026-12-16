@@ -5,7 +5,7 @@ import com.karina.prriskanalyzer.entity.RiskFinding;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
-
+//Test change for GitHub PR Risk Analyzer
 @Service
 public class RiskScoringService {
 
